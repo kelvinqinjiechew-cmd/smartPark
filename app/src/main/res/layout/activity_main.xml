@@ -8,31 +8,92 @@
 
     <!-- App Title -->
     <TextView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="#008577"/>
+    <TextView
         android:id="@+id/tvTitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="SmartPark"
+        android:text="UTAR Smart Parking"
         android:textSize="24sp"
         android:textStyle="bold"
-        android:padding="16dp"
-        android:background="#2196F3"
-        android:textColor="#FFFFFF" />
-
-    <!-- Map Title -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="UTAR Campus Parking"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:padding="12dp"
-        android:textColor="#222222" />
+        android:paddingTop="25dp"
+        android:paddingLeft="25dp"
+        android:paddingRight="25dp"
+        android:paddingBottom="15dp"
+        android:gravity="center"
+        android:background="#008577"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="30dp"/>
 
     <!-- MapLibre Map -->
     <org.maplibre.android.maps.MapView
         android:id="@+id/mapView"
         android:layout_width="match_parent"
-        android:layout_height="300dp"
-        android:layout_margin="12dp" />
+        android:layout_height="480dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginBottom="30dp"/>
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/find_button_background"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:text="Find Parking"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="30dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="0dp"
+            android:padding="10dp"
+            android:textColor="#008577"
+            android:textSize="22sp"
+            android:background="@drawable/button_background"
+            android:textStyle="bold"
+            android:text="Event Parking"
+            android:gravity="center"/>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:padding="10dp"
+            android:layout_marginRight="10dp"
+            android:textColor="#008577"
+            android:background="@drawable/button_background"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:text="Report Issue"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:textColor="#008577"
+        android:textSize="22sp"
+        android:background="@drawable/button_background"
+        android:textStyle="bold"
+        android:text="My Permit Payment"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"/>
 </LinearLayout>
