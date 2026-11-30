@@ -1,11 +1,12 @@
-
 package com.example.map;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.app.AlertDialog;
 import android.graphics.Color;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
@@ -73,6 +74,12 @@ public class MainActivity extends AppCompatActivity {
 
         // 2. Load XML
         setContentView(R.layout.activity_main);
+
+        TextView btnReportIssue=findViewById(R.id.btnReportIssue);
+        btnReportIssue.setOnClickListener(v->{
+            Intent intent=new Intent(MainActivity.this,ReportIssueActivity.class);
+            startActivity(intent);
+        });
 
         // 3. Connect MapView
         mapView = findViewById(R.id.mapView);
